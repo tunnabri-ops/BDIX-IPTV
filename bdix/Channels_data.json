@@ -12,7 +12,7 @@
     "auto_update": true,
     "update_interval": "1 hours",
     "total_channels": 22,
-    "last_update": "2026-12-20 12:53 AM (BD Time)"
+    "last_update": "2026-12-20 06:31 AM (BD Time)"
   },
   "channels": [
     {
@@ -40,44 +40,44 @@
       "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
     },
     {
-      "name": "MTRSPT",
-      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-    },
-    {
-      "name": "Trace Sport",
-      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
-    },
-    {
-      "name": "Sony TV HD",
-      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
+      "name": "Pardesi TV",
+      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
     },
     {
       "name": "Horse & Country",
       "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
     },
     {
-      "name": "Pardesi TV",
-      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
+      "name": "Sony TV HD",
+      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
-      "name": "Willow Extra",
-      "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
-    },
-    {
-      "name": "Hindi Hits HD",
-      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
-    },
-    {
-      "name": "Music TV",
-      "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
+      "name": "MTRSPT",
+      "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
     },
     {
       "name": "Bhojpuri Cinema",
       "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
+      "name": "Hindi Hits HD",
+      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
+    },
+    {
       "name": "DW",
       "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+    },
+    {
+      "name": "Willow Extra",
+      "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
+    },
+    {
+      "name": "Music TV",
+      "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
+    },
+    {
+      "name": "Trace Sport",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
     },
     {
       "name": "Radio BBC",
